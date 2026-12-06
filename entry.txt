@@ -1,0 +1,5 @@
+The 3-Lock Formula
+Lock the character first: one reference sheet — face, outfit, palette, proportions — pasted verbatim into every shot prompt.
+Lock the sound second: write the voice, tempo and music bed before any visuals, and cut every scene on the beat.
+Lock the quality last: same seed, same style tags, same aspect ratio on every generation.
+One rule holds it together: never change two locks at once — when a shot breaks, fix one lock, rerun, compare.
